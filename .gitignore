@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment & local state
+.env
+*.db
+# SQLite WAL / shared-memory sidecars (*.db does NOT match *.db-wal)
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+.index_cache/
+data/models/
+data/index/
+data/eval/quarantine/
+models/
+torchinductor_*/
+jieba.cache
+*.log
+!eval/results/*.json
+!eval/results/*.png
+
+# Personal / private material — must never be committed
+resume_work/
+
+# Vendored Swagger UI assets (downloaded, not authored)
+static/swagger/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

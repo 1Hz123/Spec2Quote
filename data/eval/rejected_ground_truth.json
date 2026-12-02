@@ -1,0 +1,47 @@
+[
+  {
+    "filename": "14_inconel_needle_valve_scan.png",
+    "true_skew_deg": 3.8,
+    "expected_error": "image_error"
+  },
+  {
+    "filename": "15_mag_flowmeter_scan.png",
+    "true_skew_deg": -4.4,
+    "expected_error": "image_error"
+  },
+  {
+    "filename": "16_ptfe_energized_seal_scan.png",
+    "true_skew_deg": 4.1,
+    "expected_error": "image_error"
+  },
+  {
+    "filename": "17_inconel_stud_bolt_scan.png",
+    "true_skew_deg": -3.5,
+    "expected_error": "image_error"
+  },
+  {
+    "filename": "18_hydraulic_cylinder_scan.pdf",
+    "true_skew_deg": 4.6,
+    "expected_error": "scanned_pdf"
+  },
+  {
+    "filename": "18_hydraulic_cylinder_scan.png",
+    "true_skew_deg": 4.6,
+    "expected_error": "image_error"
+  },
+  {
+    "filename": "19_offshore_pipe_clamp_scan.png",
+    "true_skew_deg": -3.9,
+    "expected_error": "image_error"
+  },
+  {
+    "filename": "20_safety_relief_valve_scan.pdf",
+    "true_skew_deg": 3.4,
+    "expected_error": "scanned_pdf"
+  },
+  {
+    "filename": "20_safety_relief_valve_scan.png",
+    "true_skew_deg": 3.4,
+    "expected_error": "image_error"
+  }
+]

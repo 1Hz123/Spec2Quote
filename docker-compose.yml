@@ -1,0 +1,57 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: spec2quote-mysql
+    restart: unless-stopped
+    environment:
+      # Override via a local .env file; defaults are for local dev only.
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-rootpassword}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-spec2quote}
+      MYSQL_USER: ${MYSQL_USER:-spec2quote}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-spec2quote123}
+    ports:
+      # Bind to loopback only: do not expose MySQL to the LAN / internet.
+      - "127.0.0.1:3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./app/db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-p${MYSQL_PASSWORD:-spec2quote123}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: spec2quote-api
+    depends_on:
+      mysql:
+        condition: service_healthy
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: mysql+pymysql://${MYSQL_USER:-spec2quote}:${MYSQL_PASSWORD:-spec2quote123}@mysql:3306/${MYSQL_DATABASE:-spec2quote}?charset=utf8mb4
+      API_HOST: 0.0.0.0
+      API_PORT: 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: spec2quote-ui
+    depends_on:
+      - api
+    command: ["streamlit", "run", "ui/streamlit_app.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./eval:/app/eval:ro
+
+volumes:
+  mysql_data:

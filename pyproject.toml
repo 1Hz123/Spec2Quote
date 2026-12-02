@@ -1,0 +1,80 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spec2quote"
+version = "0.1.0"
+description = "Hybrid RAG & Deterministic Quotation Agent for Complex Technical Specifications (Scanned PDFs, Multi-page Tables, FAISS+BM25+Rerank, FastAPI SSE, MySQL)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Spec2Quote Contributors" }]
+keywords = ["rag", "ocr", "opencv", "faiss", "agent", "fastapi", "sse", "evaluation"]
+
+dependencies = [
+  "fastapi>=0.115,<1.0",
+  "uvicorn[standard]>=0.30,<1.0",
+  "pydantic>=2.7,<3.0",
+  "pydantic-settings>=2.2,<3.0",
+  "python-multipart>=0.0.9,<1.0",
+  "httpx>=0.27,<1.0",
+  "openai>=1.50,<4.0",
+  "sqlalchemy>=2.0,<3.0",
+  "pymysql>=1.1,<2.0",
+  "cryptography>=46.0.5,<47.0",
+  "numpy>=1.26,<3.0",
+  "pillow>=12.3,<13.0",
+  "pdfplumber>=0.11,<1.0",
+  "jieba>=0.42.1,<1.0",
+  "rank-bm25>=0.2.2,<1.0",
+  "faiss-cpu>=1.8.0,<2.0",
+  "torch>=2.2,<3.0",
+  "transformers>=4.52.1,<5.0",
+  "sentence-transformers>=3.0,<6.0",
+  "reportlab>=4.1,<5.0",
+  "streamlit>=1.36,<2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0,<10.0",
+  "pytest-cov>=5.0,<7.0",
+  "pytest-asyncio>=0.23,<2.0",
+  "ruff>=0.6,<1.0",
+  "locust>=2.28,<3.0",
+]
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple/"
+default = true
+
+[project.scripts]
+spec2quote-api = "app.main:run"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --strict-markers"
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["."]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = ["B008", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+"eval/*" = ["E402"]
+"scripts/*" = ["E402"]
+# Declarative corpus tables: one spec / eval-case row per line keeps the generated
+# dataset diffable and directly comparable with the rendered Markdown documents.
+"scripts/generate_dataset.py" = ["E501"]

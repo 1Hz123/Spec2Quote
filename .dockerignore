@@ -1,0 +1,28 @@
+# Version control / caches
+.git
+.gitignore
+__pycache__
+*.py[cod]
+.pytest_cache
+.ruff_cache
+.coverage
+htmlcov
+.venv
+*.egg-info
+
+# Local runtime state (mounted at runtime via docker-compose)
+.env
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/models
+data/index
+
+# Personal material / vendored assets outside the build scope
+resume_work
+static/swagger
+
+# Evaluation artifacts are produced in the container/host, not baked into the image
+eval/results

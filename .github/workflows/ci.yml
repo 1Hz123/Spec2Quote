@@ -1,0 +1,37 @@
+name: Spec2Quote CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+# Least privilege: the workflow only reads the repository.
+permissions:
+  contents: read
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Run Ruff lint check
+        run: ruff check app tests eval scripts ui
+
+      - name: Run Pytest offline suite
+        env:
+          LLM_MODE: mock
+          EMBEDDING_BACKEND: hash
+          RERANKER_BACKEND: lexical
+        run: pytest -v --cov=app

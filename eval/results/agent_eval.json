@@ -1,0 +1,441 @@
+{
+  "total_cases": 36,
+  "llm_mode": "mock",
+  "tool_trajectory_accuracy": 1.0,
+  "zero_error_calc_accuracy": 1.0,
+  "clarification_guardrail_accuracy": 1.0,
+  "avg_faithfulness_score": 1.0,
+  "cases": [
+    {
+      "id": "Q01",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q02",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q03",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q04",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q05",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q06",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q07",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q08",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q09",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q10",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q11",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q12",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q13",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q14",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q15",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q16",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q17",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q18",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q19",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q20",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q21",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q22",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q23",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q24",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q25",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q26",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q27",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q28",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q29",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q30",
+      "status": "quoted",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "calculate_quotation"
+      ],
+      "tool_ok": true,
+      "calc_ok": true,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q31",
+      "status": "clarification_needed",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "ask_clarification"
+      ],
+      "tool_ok": true,
+      "calc_ok": null,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q32",
+      "status": "clarification_needed",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "ask_clarification"
+      ],
+      "tool_ok": true,
+      "calc_ok": null,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q33",
+      "status": "clarification_needed",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "ask_clarification"
+      ],
+      "tool_ok": true,
+      "calc_ok": null,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q34",
+      "status": "clarification_needed",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "ask_clarification"
+      ],
+      "tool_ok": true,
+      "calc_ok": null,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q35",
+      "status": "clarification_needed",
+      "tool_trace": [
+        "search_spec_docs",
+        "query_sku_info",
+        "ask_clarification"
+      ],
+      "tool_ok": true,
+      "calc_ok": null,
+      "faithfulness": 1.0
+    },
+    {
+      "id": "Q36",
+      "status": "clarification_needed",
+      "tool_trace": [
+        "search_spec_docs",
+        "ask_clarification"
+      ],
+      "tool_ok": true,
+      "calc_ok": null,
+      "faithfulness": 1.0
+    }
+  ]
+}

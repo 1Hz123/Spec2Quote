@@ -1,0 +1,128 @@
+{
+  "temperature": 0.3,
+  "core_inquiries": 10,
+  "runs_per_inquiry": 5,
+  "pass_at_5_rate": 1.0,
+  "details": [
+    {
+      "id": "Q01",
+      "expected_total": 14383.95,
+      "runs_total_prices": [
+        14383.95,
+        14383.95,
+        14383.95,
+        14383.95,
+        14383.95
+      ],
+      "pass_at_5": true
+    },
+    {
+      "id": "Q02",
+      "expected_total": 26220.0,
+      "runs_total_prices": [
+        26220.0,
+        26220.0,
+        26220.0,
+        26220.0,
+        26220.0
+      ],
+      "pass_at_5": true
+    },
+    {
+      "id": "Q03",
+      "expected_total": 26827.2,
+      "runs_total_prices": [
+        26827.2,
+        26827.2,
+        26827.2,
+        26827.2,
+        26827.2
+      ],
+      "pass_at_5": true
+    },
+    {
+      "id": "Q04",
+      "expected_total": 6849.5,
+      "runs_total_prices": [
+        6849.5,
+        6849.5,
+        6849.5,
+        6849.5,
+        6849.5
+      ],
+      "pass_at_5": true
+    },
+    {
+      "id": "Q05",
+      "expected_total": 9013.13,
+      "runs_total_prices": [
+        9013.13,
+        9013.13,
+        9013.13,
+        9013.13,
+        9013.13
+      ],
+      "pass_at_5": true
+    },
+    {
+      "id": "Q06",
+      "expected_total": 7344.0,
+      "runs_total_prices": [
+        7344.0,
+        7344.0,
+        7344.0,
+        7344.0,
+        7344.0
+      ],
+      "pass_at_5": true
+    },
+    {
+      "id": "Q07",
+      "expected_total": 2450.0,
+      "runs_total_prices": [
+        2450.0,
+        2450.0,
+        2450.0,
+        2450.0,
+        2450.0
+      ],
+      "pass_at_5": true
+    },
+    {
+      "id": "Q08",
+      "expected_total": 32659.2,
+      "runs_total_prices": [
+        32659.2,
+        32659.2,
+        32659.2,
+        32659.2,
+        32659.2
+      ],
+      "pass_at_5": true
+    },
+    {
+      "id": "Q09",
+      "expected_total": 980.0,
+      "runs_total_prices": [
+        980.0,
+        980.0,
+        980.0,
+        980.0,
+        980.0
+      ],
+      "pass_at_5": true
+    },
+    {
+      "id": "Q10",
+      "expected_total": 849.75,
+      "runs_total_prices": [
+        849.75,
+        849.75,
+        849.75,
+        849.75,
+        849.75
+      ],
+      "pass_at_5": true
+    }
+  ]
+}

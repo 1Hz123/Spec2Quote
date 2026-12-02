@@ -1,0 +1,120 @@
+{
+  "rejected_samples": 9,
+  "rejected_correct": 9,
+  "rejection_accuracy": 1.0,
+  "accepted_samples": 7,
+  "accepted_correct": 0,
+  "acceptance_rate": 0.0,
+  "max_skew_deg": 0.0,
+  "rejected": [
+    {
+      "filename": "14_inconel_needle_valve_scan.png",
+      "expected_error": "image_error",
+      "actual_error": "image_error",
+      "correct": true,
+      "latency_ms": 1.1,
+      "message": "图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "15_mag_flowmeter_scan.png",
+      "expected_error": "image_error",
+      "actual_error": "image_error",
+      "correct": true,
+      "latency_ms": 1.0,
+      "message": "图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "16_ptfe_energized_seal_scan.png",
+      "expected_error": "image_error",
+      "actual_error": "image_error",
+      "correct": true,
+      "latency_ms": 0.8,
+      "message": "图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "17_inconel_stud_bolt_scan.png",
+      "expected_error": "image_error",
+      "actual_error": "image_error",
+      "correct": true,
+      "latency_ms": 0.8,
+      "message": "图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "18_hydraulic_cylinder_scan.pdf",
+      "expected_error": "scanned_pdf",
+      "actual_error": "scanned_pdf",
+      "correct": true,
+      "latency_ms": 12.8,
+      "message": "PDF 第 1 页没有文本层（疑似扫描件）：18_hydraulic_cylinder_scan.pdf。本系统仅接受带文本层的正常 PDF。"
+    },
+    {
+      "filename": "18_hydraulic_cylinder_scan.png",
+      "expected_error": "image_error",
+      "actual_error": "image_error",
+      "correct": true,
+      "latency_ms": 0.8,
+      "message": "图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "19_offshore_pipe_clamp_scan.png",
+      "expected_error": "image_error",
+      "actual_error": "image_error",
+      "correct": true,
+      "latency_ms": 0.7,
+      "message": "图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "20_safety_relief_valve_scan.pdf",
+      "expected_error": "scanned_pdf",
+      "actual_error": "scanned_pdf",
+      "correct": true,
+      "latency_ms": 12.3,
+      "message": "PDF 第 1 页没有文本层（疑似扫描件）：20_safety_relief_valve_scan.pdf。本系统仅接受带文本层的正常 PDF。"
+    },
+    {
+      "filename": "20_safety_relief_valve_scan.png",
+      "expected_error": "image_error",
+      "actual_error": "image_error",
+      "correct": true,
+      "latency_ms": 0.9,
+      "message": "图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    }
+  ],
+  "accepted": [
+    {
+      "filename": "14_inconel_needle_valve_scan.png",
+      "accepted": false,
+      "error": "image_error: 图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "15_mag_flowmeter_scan.png",
+      "accepted": false,
+      "error": "image_error: 图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "16_ptfe_energized_seal_scan.png",
+      "accepted": false,
+      "error": "image_error: 图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "17_inconel_stud_bolt_scan.png",
+      "accepted": false,
+      "error": "image_error: 图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "18_hydraulic_cylinder_scan.png",
+      "accepted": false,
+      "error": "image_error: 图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "19_offshore_pipe_clamp_scan.png",
+      "accepted": false,
+      "error": "image_error: 图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    },
+    {
+      "filename": "20_safety_relief_valve_scan.png",
+      "accepted": false,
+      "error": "image_error: 图片解析组件未安装，无法读取图片。请先执行：pip install -e D:\\AIproject\\opencv-preprocessor"
+    }
+  ]
+}
